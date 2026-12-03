@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Anti Distractor
+Comment=Track screen time and stay focused
+Exec=/usr/bin/screenguard
+Icon=screenguard
+Terminal=false
+Type=Application
+Categories=Utility;Clock;
+StartupWMClass=screenguard
+StartupNotify=true
+Keywords=screenguard;screen;time;wellbeing;focus;limit;
+X-GNOME-Autostart-enabled=true
